@@ -1,0 +1,17 @@
+# Archivos locales de Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Estado de Terraform
+*.tfstate
+*.tfstate.*
+
+# Variables de entorno y secretos
+*.tfvars
+*.tfvars.json
+.env
+*.pem
+
+# Archivos de respaldo y logs
+crash.log
+*.backup
